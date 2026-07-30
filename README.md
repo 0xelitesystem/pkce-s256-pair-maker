@@ -26,6 +26,10 @@ The page asks your browser's WebCrypto API for cryptographically strong random b
 
 Everything runs in your browser. The verifier and challenge are generated locally, never uploaded, and never sent anywhere. There are no analytics, no cookies, and no network requests of any kind.
 
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
+
 ## License
 
 MIT
