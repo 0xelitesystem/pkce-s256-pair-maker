@@ -313,6 +313,45 @@
     pre.snippet { font-size: 0.76rem; }
   }
 </style>
+<style>
+/* elitesystem brand tokens: chrome only, meaning preserved */
+:root, :root[data-theme="dark"] {
+  --accent: #d4ff3a;
+  --accent-dim: #ffb454;
+  --accent-ink: #0a0a0a;
+  --bg: #0a0a0a;
+  --border: #1f1f1d;
+  --border-strong: #2a2a27;
+  --code-bg: #111110;
+  --err: #ff6450;
+  --grid: #1f1f1d;
+  --muted: #6e6e68;
+  --ok: #7ddc7d;
+  --panel: #111110;
+  --panel-2: #161614;
+  --text: #e8e8e3;
+  --warn: #ffb454;
+}
+:root[data-theme="light"] {
+  --accent: #2d6b00;
+  --accent-dim: #a05a00;
+  --accent-ink: #ffffff;
+  --bg: #e8ebef;
+  --border: #c8cdd5;
+  --border-strong: #aab0ba;
+  --code-bg: #dee2e8;
+  --err: #b8341a;
+  --grid: #c8cdd5;
+  --muted: #6e6e68;
+  --ok: #1a5c2e;
+  --panel: #dee2e8;
+  --panel-2: #d3d7df;
+  --text: #0a0a0a;
+  --warn: #a05a00;
+}
+:root { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+</style>
 </head>
 <body>
 
