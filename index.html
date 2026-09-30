@@ -291,6 +291,7 @@
     line-height: 1.7;
   }
   pre.snippet code { background: none; border: 0; padding: 0; font-size: inherit; }
+  pre.snippet:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .hl { background: var(--hl-bg); border-radius: 2px; padding: 1px 3px; overflow-wrap: anywhere; }
   .cmt { color: var(--muted); }
 
@@ -325,7 +326,7 @@
   --code-bg: #111110;
   --err: #ff6450;
   --grid: #1f1f1d;
-  --muted: #6e6e68;
+  --muted: #898983;
   --ok: #7ddc7d;
   --panel: #111110;
   --panel-2: #161614;
@@ -342,7 +343,7 @@
   --code-bg: #dee2e8;
   --err: #a82d14;
   --grid: #c8cdd5;
-  --muted: #6e6e68;
+  --muted: #5c5c56;
   --ok: #1a5c2e;
   --panel: #dee2e8;
   --panel-2: #d3d7df;
@@ -455,7 +456,7 @@
     <p class="section-sub">Two steps, two channels. The challenge rides the observable front channel; the verifier only ever appears in the direct back-channel call. The highlighted values update live with your generated pair.</p>
 
     <p class="snippet-label">Step 1 <span class="chan">/ front channel</span>: send the user to the authorize endpoint</p>
-    <pre class="snippet"><code>https://auth.example.com/authorize
+    <pre class="snippet" tabindex="0" role="region" aria-label="Step 1 example: authorize request URL"><code>https://auth.example.com/authorize
   ?response_type=code
   &amp;client_id=your-client-id
   &amp;redirect_uri=https://app.example.com/callback
@@ -465,7 +466,7 @@
   &amp;code_challenge_method=<span class="hl">S256</span></code></pre>
 
     <p class="snippet-label">Step 2 <span class="chan">/ back channel</span>: swap the returned code for tokens</p>
-    <pre class="snippet"><code>POST https://auth.example.com/token
+    <pre class="snippet" tabindex="0" role="region" aria-label="Step 2 example: token request"><code>POST https://auth.example.com/token
 Content-Type: application/x-www-form-urlencoded
 
 grant_type=authorization_code
