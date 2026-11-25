@@ -1,12 +1,12 @@
-# PKCE Generator
+# PKCE S256 Pair Maker
 
 Generate an OAuth 2.0 PKCE code_verifier and S256 code_challenge in your browser with the WebCrypto API, plus a plain-language explainer of why PKCE exists.
 
-**Live demo:** https://0xelitesystem.github.io/pkce-generator/
+**Live demo:** https://0xelitesystem.github.io/pkce-s256-pair-maker/
 
 ## Live demo
 
-https://0xelitesystem.github.io/pkce-generator/
+https://0xelitesystem.github.io/pkce-s256-pair-maker/
 
 ## Features
 
@@ -42,8 +42,8 @@ Everything runs in your browser. The verifier and challenge are generated locall
 ## Run locally
 
 ```
-git clone https://github.com/0xelitesystem/pkce-generator
-cd pkce-generator
+git clone https://github.com/0xelitesystem/pkce-s256-pair-maker
+cd pkce-s256-pair-maker
 ```
 
 Then open `index.html` in any browser. Or serve the folder with `python -m http.server` and visit http://localhost:8000. WebCrypto `crypto.subtle` needs a secure context, so if your browser withholds it on a `file://` page, use the local server.
